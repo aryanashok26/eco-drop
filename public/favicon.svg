@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="ecoDropGrad" x1="16" y1="8" x2="48" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#32A86B" />
+      <stop offset="55%" stop-color="#208B52" />
+      <stop offset="100%" stop-color="#123D2A" />
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="25" y1="26" x2="40" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E5F4E8" />
+      <stop offset="100%" stop-color="#B5E48C" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M32 6C32 6 12 27.6 12 40.5C12 51.27 20.95 58 32 58C43.05 58 52 51.27 52 40.5C52 27.6 32 6 32 6Z"
+    fill="url(#ecoDropGrad)"
+  />
+  <path
+    d="M39.5 28.5C32.5 28.8 26.5 34.1 26.2 41.2C26.1 42.5 26.3 43.8 26.7 45C33.4 44.3 39.4 38.7 39.8 31.4C39.9 30.4 39.8 29.4 39.5 28.5Z"
+    fill="url(#leafGrad)"
+  />
+  <path
+    d="M25.5 46.5C28.2 41.5 32.5 37.3 37.2 34.4"
+    stroke="#123D2A"
+    stroke-width="2"
+    stroke-linecap="round"
+  />
+</svg>
